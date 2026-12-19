@@ -1,0 +1,12 @@
+{
+  "name": "kalpdevre-server",
+  "version": "1.0.0",
+  "description": "KALPDEVRE çevrim içi 2 kişilik WebSocket ve HTTP oyun sunucusu",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
